@@ -12,5 +12,12 @@
     "password": "123",
     "expiresAt": "2028-03-08",
     "allowOffline": true
+  },
+  {
+    "id": "a3dd8aac6cd2bae3",
+    "username": "Juan",
+    "password": "123",
+    "expiresAt": "2028-01-15",
+    "allowOffline": true
   }
 ]
