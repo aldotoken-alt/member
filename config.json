@@ -89,5 +89,12 @@
     "password": "123",
     "expiresAt": "2028-01-09",
     "allowOffline": true
+  },
+  {
+    "id": "64a3db7fe99ebde3",
+    "username": "Geri",
+    "password": "123",
+    "expiresAt": "2028-03-09",
+    "allowOffline": true
   }
 ]
