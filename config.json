@@ -145,5 +145,12 @@
     "password": "1234",
     "expiresAt": "2028-03-10",
     "allowOffline": true
+  },
+  {
+    "id": "Emonsx",
+    "username": "123",
+    "password": "",
+    "expiresAt": "2028-03-10",
+    "allowOffline": true
   }
 ]
