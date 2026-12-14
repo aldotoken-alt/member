@@ -229,26 +229,5 @@
     "password": "123",
     "expiresAt": "2028-01-13",
     "allowOffline": true
-  },
-  {
-    "id": "cef6ef13ad9188b4",
-    "username": "With2",
-    "password": "123",
-    "expiresAt": "2028-01-13",
-    "allowOffline": true
-  },
-  {
-    "id": "cef6ef13ad9188b4",
-    "username": "With3",
-    "password": "123",
-    "expiresAt": "2028-01-13",
-    "allowOffline": true
-  },
-  {
-    "id": "cef6ef13ad9188b4",
-    "username": "With4",
-    "password": "134",
-    "expiresAt": "2028-02-12",
-    "allowOffline": true
   }
 ]
