@@ -271,5 +271,12 @@
     "password": "1234",
     "expiresAt": "2028-12-16",
     "allowOffline": true
+  },
+  {
+    "id": "47a6392260ab7c8e",
+    "username": "Nvl1",
+    "password": "123",
+    "expiresAt": "2027-01-20",
+    "allowOffline": true
   }
 ]
