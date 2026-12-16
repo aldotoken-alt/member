@@ -257,5 +257,12 @@
     "password": "123",
     "expiresAt": "2028-12-15",
     "allowOffline": true
+  },
+  {
+    "id": "24120db05ea9c5e3",
+    "username": "Ecelcis",
+    "password": "1234",
+    "expiresAt": "2029-12-16",
+    "allowOffline": true
   }
 ]
