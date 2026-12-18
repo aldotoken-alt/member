@@ -376,5 +376,12 @@
     "password": "1234",
     "expiresAt": "2028-03-17",
     "allowOffline": true
+  },
+  {
+    "id": "fe8d246e84485945",
+    "username": "Billy1",
+    "password": "1234",
+    "expiresAt": "2028-02-25",
+    "allowOffline": true
   }
 ]
