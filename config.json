@@ -313,5 +313,12 @@
     "password": "189",
     "expiresAt": "2028-03-16",
     "allowOffline": true
+  },
+  {
+    "id": "603ea0b5204e286c",
+    "username": "Vekry",
+    "password": "1234",
+    "expiresAt": "2028-12-17",
+    "allowOffline": true
   }
 ]
