@@ -446,5 +446,12 @@
     "password": "12345",
     "expiresAt": "2028-01-25",
     "allowOffline": true
+  },
+  {
+    "id": "98b5e2d5d5ddb72f",
+    "username": "Cex1",
+    "password": "1235",
+    "expiresAt": "2028-01-25",
+    "allowOffline": true
   }
 ]
