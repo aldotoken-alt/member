@@ -488,5 +488,12 @@
     "password": "1234",
     "expiresAt": "2028-03-20",
     "allowOffline": true
+  },
+  {
+    "id": "45f9c385fc30b79b",
+    "username": "royzz",
+    "password": "1335",
+    "expiresAt": "2028-01-24",
+    "allowOffline": true
   }
 ]
