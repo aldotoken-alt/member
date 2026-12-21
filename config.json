@@ -463,23 +463,9 @@
   },
   {
     "id": "7800e9848b361190",
-    "username": "Christo1",
-    "password": "12345",
-    "expiresAt": "2028-03-20",
-    "allowOffline": true
-  },
-  {
-    "id": "7800e9848b361190",
     "username": "2026",
     "password": "2026",
     "expiresAt": "2028-03-20",
-    "allowOffline": true
-  },
-  {
-    "id": "7800e9848b361190",
-    "username": "11111",
-    "password": "11111",
-    "expiresAt": "2029-06-18",
     "allowOffline": true
   }
 ]
