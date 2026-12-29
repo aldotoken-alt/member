@@ -642,5 +642,12 @@
     "password": "1334",
     "expiresAt": "2028-01-30",
     "allowOffline": true
+  },
+  {
+    "id": "7cf42d00b2cd1bb5",
+    "username": "Edo01",
+    "password": "12345",
+    "expiresAt": "2028-12-29",
+    "allowOffline": true
   }
 ]
