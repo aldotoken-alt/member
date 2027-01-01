@@ -775,5 +775,12 @@
     "password": "2026",
     "expiresAt": "2028-01-30",
     "allowOffline": true
+  },
+  {
+    "id": "168b1c1f53930cd5",
+    "username": "Klif1",
+    "password": "12345",
+    "expiresAt": "2028-04-01",
+    "allowOffline": true
   }
 ]
